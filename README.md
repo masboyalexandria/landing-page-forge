@@ -6,7 +6,10 @@
 
 ## Get it on Agensi — $14.99 (deal $12.74 until ~8 Dec)
 
-**→ [Landing Page Builder on Agensi](https://www.agensi.io/skills/landing-page-builder-copy-design-in-one-file)**
+**→ [Landing Page Builder on Agensi](https://www.agensi.io/r/MASBOY?to=/skills/landing-page-builder-copy-design-in-one-file)**
+
+Links to Agensi on this page are affiliate links — if you join through them, I earn a commission on purchases for 6 months at no extra cost to you.
+
 
 One-time purchase. You get the full agent method (intake, category research, copy frameworks with weak→strong rewrites, design tokens, a 12-point self-audit checklist) plus a zero-dependency Node generator that turns a finished brief into the page. This repo is a showcase: open the real example page below and judge the output yourself.
 
@@ -43,8 +46,8 @@ Deterministic output — same brief in, same page out. Runs on Node 22+, no API 
 
 ## Build the page, then rank it
 
-- **[SEO Fixer](https://www.agensi.io/skills/seo-fixer-audit-ready-to-paste-fixes)** — scored SEO audit plus ready-to-paste title tags, meta descriptions, heading outline, alt text, Open Graph tags and JSON-LD schema for the page you just built.
-- **[Landing Page + SEO Bundle ($24.99)](https://www.agensi.io/bundles/landing-page-seo-bundle)** — both skills together, cheaper than buying separately.
+- **[SEO Fixer](https://www.agensi.io/r/MASBOY?to=/skills/seo-fixer-audit-ready-to-paste-fixes)** — scored SEO audit plus ready-to-paste title tags, meta descriptions, heading outline, alt text, Open Graph tags and JSON-LD schema for the page you just built.
+- **[Landing Page + SEO Bundle ($24.99)](https://www.agensi.io/r/MASBOY?to=/bundles/landing-page-seo-bundle)** — both skills together, cheaper than buying separately.
 
 ## License
 
