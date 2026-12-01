@@ -1,12 +1,12 @@
-# Landing Page Forge — Copy + Design in One File
+# Landing Page Builder — Copy + Design in One File
 
-![Landing Page Forge logo](logo.png)
+![Landing Page Builder logo](logo.png)
 
 **A complete landing page — category research, conversion copy, and a de-slop design system — generated as one self-contained HTML file from a short brief**, with three A/B headline variants and a built-in self-audit.
 
 ## Get it on Agensi — $14.99 (deal $12.74 until ~8 Dec)
 
-**→ [Landing Page Forge on Agensi](https://www.agensi.io/skills/landing-page-forge-copy-design-in-one-file)**
+**→ [Landing Page Builder on Agensi](https://www.agensi.io/skills/landing-page-builder-copy-design-in-one-file)**
 
 One-time purchase. You get the full agent method (intake, category research, copy frameworks with weak→strong rewrites, design tokens, a 12-point self-audit checklist) plus a zero-dependency Node generator that turns a finished brief into the page. This repo is a showcase: open the real example page below and judge the output yourself.
 
